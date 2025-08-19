@@ -1,0 +1,22 @@
+flask
+requests
+python-dotenv
+flask-cors
+transformers
+torch
+accelerate
+bitsandbytes
+llama-cpp-python
+flask-cors
+deepface
+opencv-python
+numpy
+tensorflow
+
+# 페이스 로그인
+flask==2.3.3
+flask-cors==4.0.0
+deepface==0.0.79
+opencv-python==4.8.1.78
+numpy==1.24.3
+tensorflow==2.13.0
